@@ -11,6 +11,9 @@ namespace Joby\Smol\Sentry\InspectionRules;
 
 use Joby\Smol\Sentry\Severity;
 
+/**
+ * @deprecated following OWASP's decision to stop attempting to track/block user agents
+ */
 class MaliciousUserAgents extends AbstractDataFileRule
 {
 

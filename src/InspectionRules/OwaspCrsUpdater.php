@@ -22,7 +22,6 @@ class OwaspCrsUpdater
     {
         static::copy("ai-critical-artifacts.data");
         static::copy("restricted-files.data");
-        static::copy("scanners-user-agents.data");
     }
 
     protected static function copy(string $filename): void
