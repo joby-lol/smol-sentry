@@ -186,14 +186,13 @@ class InspectorTest extends TestCase
         $this->inspector->addDefaultRules();
         $this->assertArrayHasKey('path_manipulation', $this->inspector->rules);
         $this->assertArrayHasKey('restricted_files', $this->inspector->rules);
-        $this->assertArrayHasKey('malicious_user_agents', $this->inspector->rules);
+        $this->assertArrayNotHasKey('malicious_user_agents', $this->inspector->rules);
     }
 
     // Helpers
 
     protected function mockRule(Severity|null $returns, bool $should_be_called = true): InspectionRule
     {
-
         return new class ($returns, $should_be_called) implements InspectionRule {
 
             public function __construct(

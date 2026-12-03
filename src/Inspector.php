@@ -10,7 +10,6 @@
 namespace Joby\Smol\Sentry;
 
 use Joby\Smol\Sentry\InspectionRules\InspectionRule;
-use Joby\Smol\Sentry\InspectionRules\MaliciousUserAgents;
 use Joby\Smol\Sentry\InspectionRules\PathManipulation;
 use Joby\Smol\Sentry\InspectionRules\RequestData;
 use Joby\Smol\Sentry\InspectionRules\RestrictedFiles;
@@ -76,7 +75,6 @@ class Inspector
     {
         $this->rules['path_manipulation'] = new PathManipulation();
         $this->rules['restricted_files'] = new RestrictedFiles();
-        $this->rules['malicious_user_agents'] = new MaliciousUserAgents();
         return $this;
     }
 
